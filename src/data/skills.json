@@ -1,13 +1,8 @@
 [
     {
-        "icon": "ExpressLogo",
-        "iconAlt": "logo Express",
-        "text": "Express"
-    },
-    {
-        "icon": "NodeLogo",
-        "iconAlt": "logo Node",
-        "text": "Node.js"
+        "icon": "PythonLogo",
+        "iconAlt": "logo Python",
+        "text": "Python"
     },
     {
         "icon": "DjangoLogo",
@@ -15,19 +10,9 @@
         "text": "Django"
     },
     {
-        "icon": "PythonLogo",
-        "iconAlt": "logo Python",
-        "text": "Python"
-    },
-    {
-        "icon": "TailwindLogo",
-        "iconAlt": "logo Tailwind",
-        "text": "Tailwind"
-    },
-    {
-        "icon": "ReactLogo",
-        "iconAlt": "logo React",
-        "text": "React"
+        "icon": "GoLogo",
+        "iconAlt": "logo Go",
+        "text": "Go"
     },
     {
         "icon": "TypeScriptLogo",
@@ -35,18 +20,23 @@
         "text": "TypeScript"
     },
     {
-        "icon": "JavaScriptLogo",
-        "iconAlt": "logo JavaScript",
-        "text": "JavaScript"
+        "icon": "ReactLogo",
+        "iconAlt": "logo React",
+        "text": "React"
     },
     {
-        "icon": "CSSLogo",
-        "iconAlt": "logo CSS",
-        "text": "CSS"
+        "icon": "PostgreSQLLogo",
+        "iconAlt": "logo PostgreSQL",
+        "text": "PostgreSQL"
     },
     {
-        "icon": "HTMLLogo",
-        "iconAlt": "logo HTML",
-        "text": "HTML"
+        "icon": "DockerLogo",
+        "iconAlt": "logo Docker",
+        "text": "Docker"
+    },
+    {
+        "icon": "GitLabLogo",
+        "iconAlt": "logo GitLab",
+        "text": "GitLab"
     }
 ]

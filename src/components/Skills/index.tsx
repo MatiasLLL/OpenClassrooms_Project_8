@@ -1,36 +1,25 @@
 import React, { useMemo, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import skillsData from '../../data/skills.json';
-import HTMLLogo from '../../assets/skills/logo-html.svg';
-import CSSLogo from '../../assets/skills/logo-css.svg';
-import JavaScriptLogo from '../../assets/skills/logo-javascript.svg';
-// import SassLogo from '../../assets/skills/logo-sass.svg';
-import TypeScriptLogo from '../../assets/skills/logo-typescript.svg';
-import ReactLogo from '../../assets/skills/logo-react.svg';
-import TailwindLogo from '../../assets/skills/logo-tailwind.svg';
+import GoLogo from '../../assets/skills/logo-go.svg';
 import PythonLogo from '../../assets/skills/logo-python.svg';
 import DjangoLogo from '../../assets/skills/logo-django.svg';
-import NodeLogo from '../../assets/skills/logo-node.svg';
-import ExpressLogo from '../../assets/skills/logo-express.svg';
-// import SolidityLogo from '../../assets/skills/logo-solidity.svg';
+import TypeScriptLogo from '../../assets/skills/logo-typescript.svg';
+import ReactLogo from '../../assets/skills/logo-react.svg';
+import PostgreSQLLogo from '../../assets/skills/logo-postgresql.svg';
+import DockerLogo from '../../assets/skills/logo-docker.svg';
+import GitLabLogo from '../../assets/skills/logo-gitlab.svg';
 import InfiniteMovingCards from '../ui/infinite-moving-cards';
 
 const logoMap: { [key: string]: string } = {
-    // SolidityLogo,
-
-    ExpressLogo,
-    NodeLogo,
-
-    DjangoLogo,
+    GoLogo,
     PythonLogo,
-
-    TailwindLogo,
-    ReactLogo,
-    // SassLogo,
+    DjangoLogo,
     TypeScriptLogo,
-    JavaScriptLogo,
-    CSSLogo,
-    HTMLLogo,
+    ReactLogo,
+    PostgreSQLLogo,
+    DockerLogo,
+    GitLabLogo,
 };
 
 interface SkillsCardProps {
