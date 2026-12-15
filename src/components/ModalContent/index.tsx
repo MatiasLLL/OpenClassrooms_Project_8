@@ -28,8 +28,7 @@ function ModalContent({
     return (
         <div className="flex flex-col h-full px-10 pt-7 pb-4 lg:px-7 lg:pt-5 lg:pb-3 sm:pt-4 xs:px-5 justify-center text-darkGrey xs:pt-3 z-50">
             <div className="flex h-4/5 xs:flex-wrap">
-                {websiteLink === '' &&
-                gitHubLink === 'https://github.com/MatiasLLL/Flash_Loan' ? (
+                {projectName === 'flashloan' ? (
                     <div className="w-full pb-0.5 flex flex-col justify-start items-center">
                         {/* <Dialog.Title
                             as="h3"
@@ -38,7 +37,7 @@ function ModalContent({
                             {t(`projects.${projectName}.title`)}
                         </Dialog.Title> */}
                         <img
-                            className="h-[10%] w-fit object-contain my-2 sm:h-[6%] sm:p-0 sm:my-1 xs:h-[5%] xs:my-px"
+                            className="h-[10%] shrink-0 w-fit object-contain my-2 sm:h-[6%] sm:p-0 sm:my-1 xs:h-[5%] xs:my-px"
                             src={logo}
                             alt={logoAlt}
                         />
@@ -140,7 +139,9 @@ function ModalContent({
                 )}
             </div>
             <div className="flex flex-col justify-around items-center h-[18%] sm:h-[14%] mt-2">
-                <span className="inline-block w-full h-0.5 bg-gradient-to-r from-darkBlue/40 to-darkBlue/70 rounded-full"></span>
+                {gitHubLink !== '' && (
+                    <span className="inline-block w-full h-0.5 bg-gradient-to-r from-darkBlue/40 to-darkBlue/70 rounded-full"></span>
+                )}
                 {gitHubLink !== '' && (
                     <a
                         href={gitHubLink}

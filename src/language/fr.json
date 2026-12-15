@@ -72,8 +72,8 @@
             "website-link": "Lien vers le site"
         },
         "flashloan": {
-            "title": "Flash Loan",
-            "description": "J'ai développé un bot d'arbitrage de flash loan sur le réseau Polygon en utilisant Aave et Ethers.js pour exploiter les écarts de prix entre les échanges. J'ai créé le contrat de mon flash loan et des scripts pour détecter les opportunités d'arbitrage et automatiser les interactions avec mon Flash Loan. Ce projet met en valeur mes compétences en développement de smart contracts et ma compréhension des dynamiques de marché DeFi.",
+            "title": "Liquidation Bot",
+            "description": "Un bot DeFi développé en deux temps. D'abord un bot d'arbitrage par flash loan sur Polygon (Solidity, Aave, Ethers.js). Puis une nouvelle version en Rust : un bot de liquidation sur Base qui suit des dizaines de milliers de positions de prêt en temps réel, simule chaque liquidation avant d'agir (contrats Solidity testés avec Foundry) et s'appuie sur l'analyse de données historiques pour décider. Ce projet met en valeur mes compétences en smart contracts, en Rust et en systèmes temps réel.",
             "website-link": ""
         }
     },

@@ -15,7 +15,7 @@ import logoPortfolio from '../../assets/projects/logo-Portfolio.png';
 import logoPortfoliov2 from '../../assets/projects/logo-Portfolio-v2.png';
 import logoPAWA from '../../assets/projects/logo-PAWA.png';
 import logoSpaceDolphin from '../../assets/projects/logo-SpaceDolphin.png';
-import logoFlashLoan from '../../assets/projects/logo-FlashLoan.png';
+import logoLiquidationBot from '../../assets/projects/logo-LiquidationBot.png';
 
 const logoMap: { [key: string]: string } = {
     logoBooki,
@@ -28,7 +28,7 @@ const logoMap: { [key: string]: string } = {
     logoPortfoliov2,
     logoPAWA,
     logoSpaceDolphin,
-    logoFlashLoan,
+    logoLiquidationBot,
 };
 
 function LatestProjects() {

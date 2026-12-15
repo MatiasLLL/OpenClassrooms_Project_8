@@ -1,13 +1,13 @@
 [
     {
-        "logo": "logoFlashLoan",
-        "logoAlt": "Flash Loan",
+        "logo": "logoLiquidationBot",
+        "logoAlt": "Liquidation Bot",
         "content": {
-            "logo": "logoFlashLoan",
-            "logoAlt": "Flash Loan",
+            "logo": "logoLiquidationBot",
+            "logoAlt": "Liquidation Bot",
             "projectName": "flashloan",
             "websiteLink": "",
-            "gitHubLink": "https://github.com/MatiasLLL/Flash_Loan"
+            "gitHubLink": ""
         }
     },
     {
