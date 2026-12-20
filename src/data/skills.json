@@ -1,13 +1,13 @@
 [
     {
-        "icon": "PythonLogo",
-        "iconAlt": "logo Python",
-        "text": "Python"
-    },
-    {
         "icon": "DjangoLogo",
         "iconAlt": "logo Django",
         "text": "Django"
+    },
+    {
+        "icon": "PythonLogo",
+        "iconAlt": "logo Python",
+        "text": "Python"
     },
     {
         "icon": "GoLogo",
